@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/cli/go-gh/v2 v2.17.1
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/image v0.47.0
+	golang.org/x/image v0.48.0
 )
 
 require (
